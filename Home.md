@@ -1,1 +1,1 @@
-## ### Welcome to the DBMS-project wiki!
+### Welcome to the DBMS-project wiki!
